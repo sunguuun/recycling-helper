@@ -1,0 +1,6 @@
+fastapi==0.141.1
+uvicorn==0.52.3
+pillow==11.1.0
+python-multipart>=0.0.20
+transformers>=4.48.0
+torch>=2.6.0

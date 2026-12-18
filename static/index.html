@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>분리배출 도우미</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><header><span class="logo">♻</span><div><h1>분리배출 도우미</h1><p>사진으로 알아보는 간편한 분리배출 안내</p></div></header>
+<section class="notice">AI의 추정 결과입니다. 세부 분리배출 기준은 지역(지자체)마다 다를 수 있으니 반드시 직접 확인해 주세요.</section>
+<section class="card"><label class="upload" for="photo"><span>📷</span><strong>쓰레기 사진을 선택하세요</strong><small>JPG, PNG 등 이미지 파일 · 최대 10MB</small></label><input id="photo" type="file" accept="image/*"><div id="previewWrap" class="preview hidden"><img id="preview"><button id="again">다른 사진 선택</button></div><button id="analyze" disabled>분류하기</button><p id="status"></p></section>
+<section id="result" class="card hidden"><div id="warning" class="warning hidden">⚠ 확실하지 않으니 직접 확인해 주세요.</div><p class="eyebrow">가장 가능성 높은 품목</p><h2 id="item"></h2><div class="confidence"><div id="bar"></div></div><p id="percent"></p><h3>상위 3개 후보</h3><div id="candidates"></div><div class="guide"><h3>배출 방법</h3><p id="guidance"></p></div></section></main><script src="/static/app.js"></script></body></html>
